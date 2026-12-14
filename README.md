@@ -20,7 +20,7 @@ It includes programming assignments, practical exercises, and coding solutions d
 
 | Day | Progress |
 |---|---|
-| Day 01 | In Progress |
+| Day 01 | Basics of c++|
 | Day 02 – Day 20 | Upcoming |
 
 ## Technologies & Tools
