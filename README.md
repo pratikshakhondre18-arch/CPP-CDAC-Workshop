@@ -1,2 +1,38 @@
 # CPP-CDAC-Workshop
 Daily C++ coding practice, assignments, and programs completed during my 20-day CDAC workshop. Documenting my learning journey, improving programming skills, and building problem-solving abilities.
+# C++ Programming – CDAC Workshop
+
+## Overview
+
+This repository documents my learning and practical experience throughout a **20-day C++ programming workshop conducted by CDAC**.
+
+It includes programming assignments, practical exercises, and coding solutions developed during the workshop. The primary focus is on strengthening programming fundamentals, understanding core C++ concepts, and improving problem-solving skills through hands-on practice.
+
+## Objectives
+
+- Develop a strong foundation in C++ programming.
+- Understand fundamental and advanced programming concepts.
+- Practice coding through assignments and practical exercises.
+- Strengthen logical thinking and problem-solving abilities.
+- Gain practical experience in writing and executing C++ programs.
+
+## Daily Progress
+
+| Day | Progress |
+|---|---|
+| Day 01 | In Progress |
+| Day 02 – Day 20 | Upcoming |
+
+## Technologies & Tools
+
+- **Language:** C++
+- **Version Control:** Git
+- **Repository Hosting:** GitHub
+
+## Learning Outcomes
+
+This workshop provides an opportunity to enhance my programming knowledge, apply theoretical concepts through practical implementation, and develop a consistent coding practice.
+
+---
+
+**20 Days of Learning | Practical Implementation | Continuous Improvement**
