@@ -21,7 +21,10 @@ It includes programming assignments, practical exercises, and coding solutions d
 | Day | Progress |
 |---|---|
 | Day 01 | Basics of c++|
-| Day 02 – Day 20 | Upcoming |
+| Day 02 | Functions|
+|         |Pointers|
+| Day 03 | Arrays |
+|        | String |
 
 ## Technologies & Tools
 
