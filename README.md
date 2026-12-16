@@ -32,8 +32,10 @@ It includes programming assignments, practical exercises, and coding solutions d
  |         |          | Pass by Value & Address|
  |         |          |Pointer revision|
  |         |          |Practice functions (with algorithms)|
-| Day 03 | Arrays |
-|        | String |
+| Day 03 | Arrays | Array 1-D & 2-D quick revision|
+|        | String | Passing arrays to functions|
+|        |         | Strings|
+|        |         |        | 
 
 ## Technologies & Tools
 
