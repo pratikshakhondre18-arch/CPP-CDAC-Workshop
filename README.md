@@ -18,11 +18,20 @@ It includes programming assignments, practical exercises, and coding solutions d
 
 ## Daily Progress
 
-| Day | Progress |
-|---|---|
-| Day 01 | Basics of c++|
-| Day 02 | Functions|
-|         |Pointers|
+| Day | Topics | subtopics |
+|---|---| --- |
+| Day 01 | Basics of c++|• High level language and it’s type|
+                        |• Limitation of C language.|
+                        |• OOP language and It’s History|
+                        |• C++ Introduction & History|
+                        |• IO Streaming cin/cout|
+                        |• IO Manipulators|
+                        |• Input validations|
+| Day 02 | Functions|Input validation|
+          |Pointers| Functions – Concept|
+                    | Pass by Value & Address|
+                    |Pointer revision|
+                    |Practice functions (with algorithms)|
 | Day 03 | Arrays |
 |        | String |
 
