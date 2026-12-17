@@ -35,7 +35,10 @@ It includes programming assignments, practical exercises, and coding solutions d
 | Day 03 | Arrays | Array 1-D & 2-D quick revision|
 |        | String | Passing arrays to functions|
 |        |         | Strings|
-|        |         |        | 
+| Day 04|  Structure | Access Specifier | 
+|       |            | structure in C & C++|
+|       |            | OOP and POP|
+|        |            |         |
 
 ## Technologies & Tools
 
