@@ -38,7 +38,12 @@ It includes programming assignments, practical exercises, and coding solutions d
 | Day 04|  Structure | Access Specifier | 
 |       |            | structure in C & C++|
 |       |            | OOP and POP|
-|        |            |         |
+| Day 05 |  C++ Data types| Bool |
+|         |  References|  wchar_t |
+|         | Namespace|   using directive|
+|         | Macros|                   |
+|         |Inline functions |          |
+|         |Default arguments|          |        
 
 ## Technologies & Tools
 
