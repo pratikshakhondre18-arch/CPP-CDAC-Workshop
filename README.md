@@ -43,7 +43,8 @@ It includes programming assignments, practical exercises, and coding solutions d
 |         | Namespace|   using directive|
 |         | Macros|                   |
 |         |Inline functions |          |
-|         |Default arguments|          |        
+|         |Default arguments|          |
+| Day 06 |                  |          |
 
 ## Technologies & Tools
 
