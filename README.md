@@ -45,8 +45,9 @@ It includes programming assignments, practical exercises, and coding solutions d
 |         |Inline functions |          |
 |         |Default arguments|          |
 | Day 06 |                  |          |
+|        |                  |          |
 
-## Technologies & Tools
+## Technolo.gies & Tools
 
 - **Language:** C++
 - **Version Control:** Git
